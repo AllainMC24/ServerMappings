@@ -1,0 +1,14 @@
+{
+  "id": "keriasmp",
+  "name": "Keria SMP",
+  "description": "Survive crystal explosions, fight clan wars and climb the ranked PvP ladder.",
+  "addresses": ["keriasmp.xyz"],
+  "primaryAddress": "play.keriasmp.xyz",
+  "minecraftVersions": ["1.21.11", "26.2"],
+  "primaryMinecraftVersion": "26.2",
+  "primaryColor": "#FF8A19",
+  "secondaryColor": "#88BF36",
+  "gameTypes": ["PvP", "Survival", "Crystal PvP", "Competitive", "Practice"],
+  "primaryGameType": "PvP",
+  "crossplay": true
+}
